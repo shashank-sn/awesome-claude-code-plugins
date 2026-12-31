@@ -301,6 +301,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 
 ### Marketing Growth
 - [app-store-optimizer](./plugins/app-store-optimizer)
+- [brand-os-skills](https://github.com/shashank-sn/brand-os-skills) — Open-source 14-skill Brand OS suite for positioning, messaging, standalone brand voice, visual tokens, live audits, and GTM governance. MIT license, zero external Python dependencies. Install: `npx skills add shashank-sn/brand-os-skills` (also includes `.claude-plugin/`).
 - [claude-rank](https://github.com/Houseofmvps/claude-rank) - SEO/GEO/AEO audit with 170+ rules, auto-fix for robots.txt/sitemap.xml/llms.txt/JSON-LD
 - [content-creator](./plugins/content-creator)
 - [growth-hacker](./plugins/growth-hacker)
